@@ -7,6 +7,9 @@
 
 ![Profile Views](https://komarev.com/ghpvc/?username=AtseazzZ&label=Profile%20Views&color=3B82F6&style=for-the-badge)
 
+
+[![AtseazzZ's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=AtseazzZ&theme=0)](https://git-wrapped.com/2026/AtseazzZ)
+
 ---
 
 ## 🧑‍💻 About Me
@@ -17,23 +20,10 @@
 - 💬 Open to discussions about Java ecosystem, database design, system architecture, agent engineering, and frontend-backend collaboration.
 - 📫 Reach me at: `2787220549@qq.com`.
 - ⚡ Fun fact: I enjoy exploring CLI tools, self-hosting services, and occasionally writing tech notes.
-
-![自定义标签描述](https://camo.githubusercontent.com/5fc3f98ca3fa029a316efc7a63beaa9f8dadc6937e56f1c9b1474d6ff4d88088/68747470733a2f2f6772616467656e2e626f6b75622e776f726b6572732e6465762f62616467652f636f64652532307374796c652f70726574746965723f6772616469656e743d6666393463382c6361636664612c363165646462)&nbsp;&nbsp;![渐变标签演示](https://camo.githubusercontent.com/c55a5e47d2df5e1b58dad21f4944b92400fa3dab0d13eca6c2929c21815c6b25/68747470733a2f2f6772616467656e2e626f6b75622e776f726b6572732e6465762f62616467652f64656d6f2f617661696c61626c653f6772616469656e743d6666623833362c666336643630)&nbsp;&nbsp;![自定义渐变标签](https://camo.githubusercontent.com/afe92598bf891cc518666091b0fd5d87c50023d7accaddbb18b96058a9aeec57/68747470733a2f2f6772616467656e2e626f6b75622e776f726b6572732e6465762f6769746875622f636865636b732f626f6b75622f6772616469656e742d62616467653f6772616469656e743d6666396565632c643061316663)
-
+- 📕 My blog: [Atsea_zzZ 的小岛](https://atseazzz.github.io/)
 
 ---
 
-## Blog
-
-[Atsea_zzZ 的小岛](https://atseazzz.github.io/)
-
----
-
-## GitHub Wrapped 2026
-
-[![AtseazzZ's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=AtseazzZ&theme=0)](https://git-wrapped.com/2026/AtseazzZ)
-
----
 
 ## 🌐 3D Contribution Calendar
 
